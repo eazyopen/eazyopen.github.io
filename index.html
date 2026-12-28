@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stories Open: free, open-source tools</title>
+<meta name="description" content="Free, open-source tools that are easy to use. First one: Eazy Compare, compare and merge for Windows.">
+<link rel="canonical" href="https://storiesopen.github.io/">
+<link rel="icon" href="EazyCompare/logo.svg" type="image/svg+xml">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stories Open: free, open-source tools">
+<meta property="og:description" content="Free, open-source tools that are easy to use.">
+<meta property="og:url" content="https://storiesopen.github.io/">
+<meta property="og:image" content="https://storiesopen.github.io/EazyCompare/share.png">
+<style>
+:root { --ground: #fbfdfc; --ink: #17302f; --soft: #4b6462; --line: #d5e3e1; --teal: #0e6f7c; --teal-hover: #0b5660; --on-teal: #fff; --orange: #f08a24; --leaf: #dcefed; --leaf-2: #fdeedb; --shadow: 0 1px 2px rgb(14 60 66 / .10), 0 18px 48px -18px rgb(14 60 66 / .28); }
+@media (prefers-color-scheme: dark) { :root { --ground: #14201f; --ink: #e6f0ee; --soft: #a5bab7; --line: #304442; --teal: #5cc5c6; --teal-hover: #86d8d8; --on-teal: #0b2426; --leaf: #1a302e; --leaf-2: #262b24; --shadow: 0 1px 2px rgb(0 0 0 / .4), 0 18px 48px -18px rgb(0 0 0 / .7); } }
+* { box-sizing: border-box; }
+body { margin: 0; position: relative; min-height: 100vh; background: var(--ground); color: var(--ink); font: 1.0625rem/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+.wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+h1, h2 { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; font-weight: 600; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(2.3rem, 6.4vw, 4.25rem); letter-spacing: -.03em; line-height: 1.05; }
+h2 { font-size: clamp(1.55rem, 3vw, 2.1rem); letter-spacing: -.015em; line-height: 1.15; }
+p { margin: 0; text-wrap: pretty; }
+a { color: var(--teal); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { color: var(--teal-hover); }
+:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; border-radius: 6px; }
+.art { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+.leaves { position: absolute; right: max(-9rem, 50% - 46rem); top: -7rem; width: min(44rem, 110vw); transform: rotate(9deg); }
+.leaves path:first-child { fill: var(--leaf); }
+.leaves path:last-child { fill: var(--leaf-2); }
+header { padding-block: clamp(4rem, 11vw, 8rem) clamp(3rem, 8vw, 6rem); }
+header p { max-width: 33rem; margin-top: 1.4rem; font-size: clamp(1.1rem, 1.9vw, 1.25rem); color: var(--soft); }
+.project { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 1.5rem 3.5rem; align-items: center; padding-block: 1rem 5rem; }
+.project p { margin-top: .9rem; color: var(--soft); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; margin-top: 1.6rem; }
+.button { background: var(--teal); color: var(--on-teal); font-weight: 600; text-decoration: none; padding: .85rem 1.7rem; border-radius: 1.6rem .5rem 1.6rem 1.6rem; }
+.button:hover { background: var(--teal-hover); color: var(--on-teal); }
+img { display: block; width: 100%; height: auto; border-radius: 8px; box-shadow: var(--shadow); }
+footer { border-top: 1px solid var(--line); padding-block: 2rem 3rem; font-size: .95rem; color: var(--soft); }
+@media (max-width: 760px) { .project { grid-template-columns: minmax(0, 1fr); } .leaves { top: -3rem; right: -45vw; width: 130vw; } }
+</style>
+</head>
+<body>
+<div class="art" aria-hidden="true"><svg class="leaves" viewBox="0 0 64 64"><path d="M32 61C7 55-1 30 5 4C29 9 43 33 32 61Z"/><path d="M32 61C57 55 65 30 59 4C35 9 21 33 32 61Z"/></svg></div>
+<header class="wrap">
+  <h1>Stories Open</h1>
+  <p>Free, open-source tools that are easy to use.</p>
+</header>
+<main class="wrap">
+  <article class="project">
+    <div>
+      <h2>Eazy Compare</h2>
+      <p>Compare and merge files on Windows. Text, code, folders, tables, pictures and binary files, side by side. Based on WinMerge.</p>
+      <div class="actions"><a class="button" href="EazyCompare/">Open Eazy Compare</a><a href="https://github.com/storiesopen/EazyCompare">Source code</a></div>
+    </div>
+    <a href="EazyCompare/" tabindex="-1"><img src="EazyCompare/images/text-compare.png" width="1402" height="850" alt="Two versions of a Java file side by side in Eazy Compare."></a>
+  </article>
+</main>
+<footer class="wrap"><p>Everything here is on <a href="https://github.com/storiesopen">GitHub</a>.</p></footer>
+</body>
+</html>
